@@ -1,8 +1,10 @@
 # Schwörer Lüftung Cards
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release](https://img.shields.io/github/v/release/josa42/homeassistant-schwoerer-lueftung-cards?style=flat-square)](https://github.com/josa42/homeassistant-schwoerer-lueftung-cards/releases)
 [![License](https://img.shields.io/github/license/josa42/homeassistant-schwoerer-lueftung-cards?style=flat-square)](LICENSE)
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg?style=flat-square)](https://hacs.xyz/)
+<!-- ha-marketplace:exclude-end -->
 
 Dashboard cards for the [Schwörer Lüftung integration](https://github.com/josa42/homeassistant-schwoerer-lueftung).
 
@@ -78,6 +80,7 @@ the room. [Reference](docs/reference.md#widths) lists the widths.
 
 <br><br>
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=josa42&repository=homeassistant-schwoerer-lueftung-cards&category=plugin)
@@ -86,6 +89,7 @@ the room. [Reference](docs/reference.md#widths) lists the widths.
 by hand and installing without HACS.
 
 <br><br>
+<!-- ha-marketplace:exclude-end -->
 
 ## Documentation
 
@@ -95,6 +99,7 @@ by hand and installing without HACS.
 
 <br><br>
 
+<!-- ha-marketplace:exclude-start -->
 ## Development
 
 `npm run sandbox` serves a test page at <http://127.0.0.1:8765/sandbox/>. It
@@ -105,6 +110,7 @@ bypass, the fan rate, each temperature, the card width and the room.
 `npm run preview` renders the GIFs in `assets/`.
 
 <br><br>
+<!-- ha-marketplace:exclude-end -->
 
 ## License
 
